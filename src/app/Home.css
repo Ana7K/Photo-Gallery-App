@@ -1,0 +1,29 @@
+@import "../shared/styles/colors.css";
+
+.search-row {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0 1.5rem 0;
+}
+
+.search {
+  width: 320px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.loading,
+.error {
+  text-align: center;
+  margin: 1.5rem 0;
+  font-size: 1rem;
+}
+.error {
+  color: red;
+}
